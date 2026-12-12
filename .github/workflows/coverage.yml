@@ -1,7 +1,10 @@
 name: Tests Pass with 100% Coverage
 
-on: ["push", "pull_request"]
-
+on:
+  push:
+    branches-ignore: ["main"]
+    tags: ["**"]
+  pull_request:
 env:
   FOUNDRY_PROFILE: ci
 
